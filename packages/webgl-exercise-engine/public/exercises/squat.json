@@ -1,0 +1,5 @@
+{
+  "id": "squat",
+  "targetFps": 120,
+  "description": "Sample squat motion path for the starter WebGL renderer"
+}

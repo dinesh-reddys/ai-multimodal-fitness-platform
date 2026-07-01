@@ -1,0 +1,29 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Go
+bin/
+coverage.out
+
+# Flutter and Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+ios/Pods/
+android/.gradle/
+
+# Node and WebAssembly packages
+node_modules/
+dist/
+*.wasm.map
+
+# IDE
+.idea/
+.vscode/
+
+# Local Supabase
+.supabase/
